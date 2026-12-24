@@ -1,0 +1,28 @@
+CONTRIBUTING
+
+Thank you for your interest in Ariadne Key.
+
+Ariadne Key is dual-licensed and maintained by Alabaster & Thread Software.
+Outside contributions (code, documentation or other material) are not accepted
+unless the contributor has first signed a contributor agreement with
+Alabaster & Thread Software.
+
+BUG REPORTS AND FEATURE REQUESTS
+Send them by e-mail to the contact address below; security problems too, never
+in a public place. Please include:
+- The Ariadne Key version (shown in the window title)
+- What you did, what you expected, and what happened instead
+- Any error message, and Ariadne_Key_Support\ariadne_key_activity.log from
+  the program folder (look through it first: it can hold record numbers and
+  user names)
+- The build log if the problem happened during a build
+  (Setup\Logs\Build_Ariadne_Key_Portable_v1_0_Latest.txt)
+
+Please do not send a copy of your database unless we ask for one. It may
+contain client information.
+
+COMMERCIAL INQUIRIES
+For commercial licensing or custom development, use the same address.
+
+CONTACT
+AlabasterAndThreadSoftware@proton.me
