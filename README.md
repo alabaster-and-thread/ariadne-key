@@ -21,6 +21,24 @@ inventory log or something of your own. A template sets the starting names:
 | `details.col4` | Column 4 | Reference Range | Par Level |
 | `details.col5` | Column 5 | Remark | Stock Status |
 
+## Screenshots
+
+The same program with two different templates (fictional data). First Animal Testing, in dark mode:
+
+| Search | Results |
+|---|---|
+| <img src="docs/images/program-sample-search.png" alt="Sample Search tab: 50 samples with filters for test type, status and date"> | <img src="docs/images/program-results.png" alt="Results tab: a chemistry panel with results, units, reference ranges and remarks"> |
+
+| Home, with open tasks | Edit Page: choose your own names |
+|---|---|
+| <img src="docs/images/program-home.png" alt="Home tab with the open tasks and their due dates"> | <img src="docs/images/program-edit-page.png" alt="Edit Page window: each Field ID with its name on screen and on reports"> |
+
+And as an inventory log, in light mode:
+
+| Search | Items |
+|---|---|
+| <img src="docs/images/program-log-search.png" alt="Log Search tab: stock logs with supplier and location"> | <img src="docs/images/program-items.png" alt="Items tab: quantities, par levels, stock status, lot numbers and expiry dates"> |
+
 ## Features
 
 - Records with entry, search and editing, linked to organizations, contacts and employees
